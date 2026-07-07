@@ -24,6 +24,7 @@ body {
     height: 80px;
     width: 200px;
     margin: 10px;
+    flex-wrap: wrap;
 }
 
 .navbar {
@@ -31,6 +32,7 @@ body {
     justify-content: space-between;
     align-items: center;
     text-align: center;
+    flex-wrap: wrap;
 }
 
 .links {
@@ -41,16 +43,9 @@ body {
 }
 
 .links a {
-    text-decoration: none;
     font-weight: bold;
     color: #3661F6;
-    transition: transform 0.3s ease;
-
-}
-
-.links a:hover {
-    transform: scale(1.2);
-    text-decoration: underline 3px solid #64CF70;
+text-decoration: none;
 }
 
 .botones {
@@ -91,12 +86,48 @@ body {
 }
 .centro{
     background-color: rgba(250, 250, 250, 0.795);
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: solid 1px rgb(0, 0, 0);
 }
 .centro img{
-    width: 130px;
-    height: 180px;
+    width: 110px;
+    height: 110px;
+}
+.aches{
+    display: flex;
+    padding: 40px;
+    align-items: center;
+    
 }
 .notificacion{
     display: flex;
     justify-content: space-between;
+}
+.notis{
+    position: relative;
+}
+.noti{
+    border: 1.5px solid rgb(255, 0, 0);
+    height: 50px;
+    width: 50px;
+    border-radius: 5px;
+    background-color: transparent;
+    transition: transform 0.5s ease , background-color 0.5s ease ;
+    color: white;
+}
+.noti:hover{
+    background-color: rgb(224, 78, 78);
+}
+.cuatro{
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    border: none;
+    color: white;
+    background-color: rgb(255, 0, 0);
+    position: absolute;
+    right: -4px;
 }
